@@ -1,0 +1,7 @@
+{
+  "name": "android",
+  "description": "Upload a photo and transform it into a different artistic style using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
